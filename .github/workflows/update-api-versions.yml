@@ -39,6 +39,9 @@ jobs:
             {"id": "cm-grasshopper",  "repo": "cm-grasshopper",  "branch": "main",   "docs": [
               {"label": None, "path": "pkg/api/rest/docs/swagger.yaml"},
             ]},
+            {"id": "cm-centipede",    "repo": "cm-centipede",    "branch": "main",   "docs": [
+              {"label": None, "path": "pkg/api/rest/docs/swagger.yaml"},
+            ]},
             {"id": "cm-damselfly",    "repo": "cm-damselfly",    "branch": "main",   "docs": [
               {"label": None, "path": "api/swagger.yaml"},
             ]},
