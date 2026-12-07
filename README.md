@@ -95,6 +95,16 @@ https://cloud-barista.github.io/api/?url=https://raw.githubusercontent.com/{org}
 <!-- VERSIONS:cm-grasshopper:END -->
 - **Releases**: https://github.com/cloud-barista/cm-grasshopper/releases
 
+### CM-Centipede
+
+- **Repository**: https://github.com/cloud-barista/cm-centipede
+<!-- VERSIONS:cm-centipede:START -->
+- **API Documentation** (12 APIs):
+  - [latest dev (main)](https://cloud-barista.github.io/api/?url=https://raw.githubusercontent.com/cloud-barista/cm-centipede/main/pkg/api/rest/docs/swagger.yaml)
+  - [v0.2.0](https://cloud-barista.github.io/api/?url=https://raw.githubusercontent.com/cloud-barista/cm-centipede/v0.2.0/pkg/api/rest/docs/swagger.yaml)
+<!-- VERSIONS:cm-centipede:END -->
+- **Releases**: https://github.com/cloud-barista/cm-centipede/releases
+
 ### CM-Damselfly
 
 - **Repository**: https://github.com/cloud-barista/cm-damselfly
